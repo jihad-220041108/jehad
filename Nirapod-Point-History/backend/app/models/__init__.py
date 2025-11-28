@@ -17,6 +17,4 @@ __all__ = [
     "UserLocation"
 ]
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

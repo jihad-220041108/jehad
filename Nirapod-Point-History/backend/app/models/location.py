@@ -21,6 +21,4 @@ class UserLocation(Base):
     # Relationships
     user = relationship("User", back_populates="location_history")
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
