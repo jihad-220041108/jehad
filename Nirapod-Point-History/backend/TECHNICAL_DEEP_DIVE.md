@@ -705,6 +705,4 @@ Then iterate based on real user data! 🚀
 
 **Ready to start? Say "Yes, let's build Phase 1!"**
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

@@ -21,6 +21,4 @@ class TokenResponse(BaseModel):
     refresh_token: str
     token_type: str = "bearer"
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
