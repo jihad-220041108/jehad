@@ -207,6 +207,4 @@ class SOSService:
 # Singleton instance
 sos_service = SOSService()
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

@@ -249,6 +249,4 @@ class RouteService:
 
 route_service = RouteService()
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
