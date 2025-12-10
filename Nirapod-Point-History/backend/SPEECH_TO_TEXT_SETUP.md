@@ -234,6 +234,4 @@ Check AI service health status
 **Status**: ✅ Backend speech-to-text service is ready!
 **Next**: Integrate with React Native frontend
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

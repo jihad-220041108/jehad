@@ -96,6 +96,4 @@ if __name__ == "__main__":
         reload=settings.DEBUG
     )
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

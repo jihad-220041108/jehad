@@ -58,6 +58,4 @@ async def get_safest_route(
             detail=f"Failed to calculate routes: {str(e)}"
         )
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
