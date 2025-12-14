@@ -94,6 +94,4 @@ async def trigger_sos(
             detail=f"Failed to trigger SOS: {str(e)}"
         )
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
