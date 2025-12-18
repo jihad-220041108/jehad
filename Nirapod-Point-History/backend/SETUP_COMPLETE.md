@@ -548,6 +548,4 @@ _Last Updated: December 16, 2025_
 _Phase: 1 (MVP Complete)_  
 _Status: ✅ READY FOR TESTING_
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

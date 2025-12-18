@@ -268,6 +268,4 @@ class SpeechService {
 
 export default new SpeechService();
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
