@@ -47,6 +47,4 @@ class CrimeReport(Base):
     # Relationships
     user = relationship("User", back_populates="crime_reports")
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

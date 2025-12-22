@@ -50,6 +50,4 @@ async def init_db():
         await conn.run_sync(Base.metadata.create_all)
         logger.info("Database tables created successfully")
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

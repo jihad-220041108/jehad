@@ -253,6 +253,4 @@ print("✅ Service loaded!")
 
 _Quick Reference v1.0 - December 16, 2025_
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
