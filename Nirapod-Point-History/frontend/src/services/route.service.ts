@@ -66,6 +66,4 @@ class RouteService {
 
 export const routeService = new RouteService();
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

@@ -10,6 +10,4 @@ const config = getDefaultConfig(__dirname);
 
 module.exports = config;
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

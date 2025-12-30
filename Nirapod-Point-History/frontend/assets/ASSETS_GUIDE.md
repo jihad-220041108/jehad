@@ -187,6 +187,4 @@ White alert/bell icon on transparent background
 - Test on different screen sizes
 - Use `resizeMode: "contain"` in app.json
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
