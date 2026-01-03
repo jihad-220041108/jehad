@@ -92,6 +92,4 @@ export const useLocationStore = create<LocationState>(set => ({
   },
 }));
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
