@@ -23,6 +23,4 @@ async def patch():
 if __name__ == "__main__":
     asyncio.run(patch())
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

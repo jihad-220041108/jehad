@@ -770,6 +770,4 @@ def get_crime_vision_service() -> CrimeVisionService:
     
     return _crime_vision_service
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

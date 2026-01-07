@@ -32,6 +32,4 @@ async def check_danger_zone(
     # TODO: Implement danger zone detection
     pass
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
