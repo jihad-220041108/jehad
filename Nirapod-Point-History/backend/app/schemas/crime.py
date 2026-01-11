@@ -56,6 +56,4 @@ class CrimeHeatmapResponse(BaseModel):
     points: List[CrimeHeatmapPoint]
     total_crimes: int
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

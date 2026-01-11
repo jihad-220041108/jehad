@@ -16,6 +16,4 @@ async def get_redis():
     """Get Redis client"""
     return redis_client
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

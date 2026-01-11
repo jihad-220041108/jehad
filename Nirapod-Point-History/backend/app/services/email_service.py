@@ -205,6 +205,4 @@ class EmailService:
 # Singleton instance
 email_service = EmailService()
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
