@@ -41,6 +41,4 @@ Once the system dependencies are installed:
    uvicorn app.main:app --reload
    ```
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

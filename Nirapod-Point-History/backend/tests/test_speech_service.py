@@ -64,6 +64,4 @@ if __name__ == "__main__":
         print("📖 Read SPEECH_TO_TEXT_SETUP.md for setup instructions")
         sys.exit(1)
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

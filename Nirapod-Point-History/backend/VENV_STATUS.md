@@ -302,6 +302,4 @@ Remove-Item -Recurse -Force venv
 **Location:** d:\NirapodPoint App\backend\venv  
 **Status:** ✅ FUNCTIONAL (awaiting PyTorch completion)
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
