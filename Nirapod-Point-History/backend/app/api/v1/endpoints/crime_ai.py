@@ -226,6 +226,4 @@ async def health_check():
             }
         )
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

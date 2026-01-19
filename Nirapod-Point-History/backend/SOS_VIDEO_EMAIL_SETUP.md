@@ -135,6 +135,4 @@ For production deployment:
 4. Monitor email delivery rates
 5. Set up SPF/DKIM records for better deliverability
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

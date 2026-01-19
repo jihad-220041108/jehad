@@ -89,6 +89,4 @@ export const darkGlassEffect = {
   borderColor: 'rgba(255, 255, 255, 0.2)',
 };
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
