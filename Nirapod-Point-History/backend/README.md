@@ -347,6 +347,4 @@ For issues and questions:
 - GitHub Issues: [Create Issue]
 - Email: support@nirapodpoint.com
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

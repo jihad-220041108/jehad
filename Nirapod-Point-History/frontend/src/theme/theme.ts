@@ -238,6 +238,4 @@ export type Theme = typeof theme;
 
 export default theme;
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
