@@ -26,6 +26,4 @@ class SOSIncident(Base):
     # Relationships
     user = relationship("User", back_populates="sos_incidents")
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

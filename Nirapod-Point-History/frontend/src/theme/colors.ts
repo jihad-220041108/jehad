@@ -58,6 +58,4 @@ export const gradients = {
   card: ['rgba(30, 41, 59, 0.8)', 'rgba(15, 23, 42, 0.6)'],
 };
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
