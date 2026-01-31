@@ -340,6 +340,4 @@ class SceneClassificationService:
             if torch.cuda.is_available():
                 torch.cuda.empty_cache()
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

@@ -251,6 +251,4 @@ uvicorn app.main:app --reload
 **Estimated Time:** 10-15 minutes (depending on internet speed)
 **Space Required:** ~2 GB for all packages
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

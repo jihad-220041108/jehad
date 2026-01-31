@@ -155,6 +155,4 @@ class LocationService {
 
 export default new LocationService();
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
