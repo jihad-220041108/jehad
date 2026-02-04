@@ -433,6 +433,4 @@ async def get_supported_crime_types():
         )
 
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

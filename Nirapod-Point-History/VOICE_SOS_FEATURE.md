@@ -54,6 +54,4 @@ To enable actual speech recognition:
 ## Next Steps
 For production deployment, configure Google Cloud Speech-to-Text API credentials to enable actual word recognition.
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
