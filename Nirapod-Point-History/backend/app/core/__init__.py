@@ -8,6 +8,4 @@ from app.core.redis import get_redis
 
 __all__ = ["settings", "get_db", "init_db", "get_current_user", "get_redis"]
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

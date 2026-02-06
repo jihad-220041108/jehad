@@ -239,6 +239,4 @@ class ApiService {
 
 export default new ApiService();
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
