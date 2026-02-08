@@ -594,6 +594,4 @@ And I'll start building! 🚀
 
 **Questions?** Let's discuss any aspect of this plan.
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

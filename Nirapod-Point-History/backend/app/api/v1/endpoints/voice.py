@@ -62,6 +62,4 @@ async def analyze_voice(
             detail=f"Failed to analyze voice: {str(e)}"
         )
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

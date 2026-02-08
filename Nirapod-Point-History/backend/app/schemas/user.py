@@ -35,6 +35,4 @@ class UserResponse(BaseModel):
     class Config:
         from_attributes = True
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
