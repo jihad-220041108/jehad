@@ -101,6 +101,4 @@ def train_model():
 if __name__ == "__main__":
     train_model()
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
