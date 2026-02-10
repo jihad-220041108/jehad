@@ -28,6 +28,4 @@ class User(Base):
     sos_incidents = relationship("SOSIncident", back_populates="user")
     location_history = relationship("UserLocation", back_populates="user")
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

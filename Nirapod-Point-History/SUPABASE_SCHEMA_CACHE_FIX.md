@@ -95,6 +95,4 @@ If the error persists after 15 minutes:
 2. Contact Supabase support
 3. Or temporarily switch to direct PostgreSQL connection (bypass PostgREST)
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
