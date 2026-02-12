@@ -102,6 +102,4 @@ After adding assets:
 3. Scan QR code
 4. App should load with your custom icon and splash screen!
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]

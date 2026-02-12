@@ -389,6 +389,4 @@ class PoseDetectionService:
         if hasattr(self, 'pose_detector'):
             self.pose_detector.close()
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
