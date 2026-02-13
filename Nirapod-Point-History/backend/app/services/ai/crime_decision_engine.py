@@ -754,6 +754,4 @@ class CrimeDecisionEngine:
             "calibration_active": True
         }
 
- // TODO: Refactor this section later [Simulated]
 
- // TODO: Refactor this section later [Simulated]
